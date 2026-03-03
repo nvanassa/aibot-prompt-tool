@@ -1,0 +1,131 @@
+{
+  "categories": [
+    {
+      "id": "ai-writing",
+      "name": "AI写作工具",
+      "subCategories": [
+        {
+          "name": "热门写作工具",
+          "items": [
+            { "id": "writing-wa-wa", "title": "蛙蛙写作", "url": "https://ai-bot.cn/sites/8204.html", "desc": "AI小说和内容创作工具" },
+            { "id": "writing-xunfei-huiwen", "title": "讯飞绘文", "url": "https://ai-bot.cn/sites/6242.html", "desc": "免费AI写作工具，5分钟生成一篇原创稿" },
+            { "id": "writing-biling", "title": "笔灵AI写作", "url": "https://ibiling.cn/?from=ai-bot", "desc": "600+写作模板，AI一键生成论文和小说，支持论文降重" },
+            { "id": "writing-xinhua-miaobi", "title": "新华妙笔", "url": "https://miaobi.xinhuaskl.com/?channel=shuzhi", "desc": "新华社推出的体制内办公学习平台与AI写作助手" },
+            { "id": "writing-gaoding-copy", "title": "稿定AI文案", "url": "https://ai-bot.cn/sites/49483.html", "desc": "小红书、公众号、短视频AI文案生成工具" },
+            { "id": "writing-01agent", "title": "01Agent", "url": "https://ai-bot.cn/sites/69212.html", "desc": "AI图文创作工具，支持生成、排版、编辑、发布" },
+            { "id": "writing-paperpal", "title": "Paperpal", "url": "https://paperpal.cn/?utm_source=aibot&utm_medium=Banner&utm_campaign=Banner", "desc": "英文论文写作助手" },
+            { "id": "writing-getdraft", "title": "GetDraft", "url": "https://ai-bot.cn/sites/67418.html", "desc": "得到推出的多AI专家协作AI写作工具" },
+            { "id": "writing-guangsu", "title": "光速写作", "url": "https://ai-bot.cn/sites/7244.html", "desc": "AI写作和PPT生成工具，支持最长15000字长文" },
+            { "id": "writing-mouwen", "title": "墨问", "url": "https://ai-bot.cn/sites/62793.html", "desc": "专为创作者设计的AI笔记与写作工具" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-image",
+      "name": "AI图像工具",
+      "subCategories": [
+        {
+          "name": "热门图像工具",
+          "items": [
+            { "id": "image-huiwa", "title": "绘蛙", "url": "https://ai-bot.cn/sites/9195.html", "desc": "AI电商营销工具，免费生成商品图" },
+            { "id": "image-liblibai", "title": "LiblibAI·哩布哩布AI", "url": "https://ai-bot.cn/sites/6474.html", "desc": "国内领先的AI图像创作平台和模型分享社区" },
+            { "id": "image-gaoding", "title": "稿定AI", "url": "https://www.gaoding.com/utms/68f2b6d26cdb4048adf21904798c7229", "desc": "一站式AI设计工具集，支持AI绘图、图片转绘画、抠图消除" },
+            { "id": "image-midjourney", "title": "Midjourney", "url": "https://ai-bot.cn/sites/56.html", "desc": "AI图像和插画生成工具" },
+            { "id": "image-stable-diffusion", "title": "Stable Diffusion", "url": "https://ai-bot.cn/sites/123.html", "desc": "Stability AI 推出的文本到图像生成模型" },
+            { "id": "image-civitai", "title": "Civitai", "url": "https://ai-bot.cn/sites/6297.html", "desc": "免费的AI图像绘画作品和模型分享平台与社区" },
+            { "id": "image-tusiart", "title": "吐司AI", "url": "https://ai-bot.cn/tusiart/", "desc": "AI绘画模型社区和在线生图平台" },
+            { "id": "image-tongyi-wanxiang", "title": "通义万相", "url": "https://ai-bot.cn/sites/3400.html", "desc": "阿里推出的AI创意内容生成平台" },
+            { "id": "image-whee", "title": "WHEE", "url": "https://ai-bot.cn/sites/2976.html", "desc": "美图推出的AI图片和绘画创作生成平台" },
+            { "id": "image-photoroom", "title": "Photoroom", "url": "https://ai-bot.cn/sites/18077.html", "desc": "在线AI图片编辑工具，支持抠图和背景处理" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-video",
+      "name": "AI视频工具",
+      "subCategories": [
+        {
+          "name": "热门视频工具",
+          "items": [
+            { "id": "video-liblibai", "title": "LiblibAI视频", "url": "https://ai-bot.cn/sites/66771.html", "desc": "一站式AI内容创作生成平台，支持图像与视频" },
+            { "id": "video-huiwa", "title": "绘蛙AI视频", "url": "https://ai-bot.cn/sites/33687.html", "desc": "绘蛙推出的AI图生视频工具" },
+            { "id": "video-soundview", "title": "SoundView", "url": "https://ai-bot.cn/sites/35756.html", "desc": "Sora视频去水印与AI视频本地化工具" },
+            { "id": "video-keevx", "title": "Keevx", "url": "https://ai-bot.cn/sites/60378.html", "desc": "开箱即用的AI数字人视频创作工具" },
+            { "id": "video-youyan", "title": "有言", "url": "https://ai-bot.cn/sites/10847.html", "desc": "一站式AI视频创作和3D数字人生成平台" },
+            { "id": "video-heygen", "title": "HeyGen", "url": "https://ai-bot.cn/sites/60917.html", "desc": "专业的AI数字人视频创作平台" },
+            { "id": "video-duiyou", "title": "堆友AI视频", "url": "https://ai-bot.cn/sites/61400.html", "desc": "堆友推出的免费AI视频生成工具" },
+            { "id": "video-bairimeng", "title": "白日梦", "url": "https://ai-bot.cn/sites/13065.html", "desc": "领先的AI创作平台，可生成最长50分钟视频" },
+            { "id": "video-vidu", "title": "Vidu", "url": "https://ai-bot.cn/sites/14695.html", "desc": "生数科技推出的AI视频生成大模型" },
+            { "id": "video-sora", "title": "Sora", "url": "https://ai-bot.cn/sites/8613.html", "desc": "OpenAI推出的AI视频生成模型" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-office",
+      "name": "AI办公工具",
+      "subCategories": [
+        {
+          "name": "热门办公工具",
+          "items": [
+            { "id": "office-aippt", "title": "AiPPT", "url": "https://www.aippt.cn/?utm_type=Navweb&utm_source=ai-bot&utm_page=aippt&utm_plan=ppt&utm_unit=AIPPT&utm_keyword=50608", "desc": "AI快速生成高质量PPT的办公工具" },
+            { "id": "office-coze-ppt", "title": "扣子PPT", "url": "https://www.coze.cn/?utm_medium=daohang&utm_source=aibot&utm_content=&utm_id=&utm_campaign=&utm_term=49156769m&utm_source_platform=", "desc": "免费一键生成精美PPT" },
+            { "id": "office-kapian-ppt", "title": "咔片PPT", "url": "https://ai-bot.cn/sites/44612.html", "desc": "AI PPT制作工具，实现设计美化全流程自动化" },
+            { "id": "office-wenduoduo", "title": "文多多AiPPT", "url": "https://docmee.cn/?source=ai-bot", "desc": "AI一键生成PPT，支持AI配图和智能资料整合" },
+            { "id": "office-islide", "title": "iSlide AIPPT", "url": "https://ai-bot.cn/sites/8840.html", "desc": "AI一键设计精美PPT，只需一句标题" },
+            { "id": "office-bosi", "title": "博思AIPPT", "url": "https://ai-bot.cn/sites/13808.html", "desc": "PPT效率神器，AI一键生成演示文稿" },
+            { "id": "office-xislide", "title": "Kimi PPT助手", "url": "https://ai-bot.cn/sites/57522.html", "desc": "Kimi推出的PPT助手，一键生成PPT" },
+            { "id": "office-quark-ppt", "title": "夸克PPT", "url": "https://ai-bot.cn/sites/66082.html", "desc": "夸克团队推出的AI PPT生成工具" },
+            { "id": "office-meitu-ppt", "title": "美图AI PPT", "url": "https://ai-bot.cn/sites/1744.html", "desc": "美图秀秀推出的免费在线AI生成PPT设计工具" },
+            { "id": "office-gamma", "title": "Gamma", "url": "https://ai-bot.cn/sites/995.html", "desc": "AI幻灯片与演示文稿生成工具" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-agent",
+      "name": "AI智能体",
+      "subCategories": [
+        {
+          "name": "热门AI智能体",
+          "items": [
+            { "id": "agent-atoms", "title": "Atoms", "url": "https://ai-bot.cn/sites/70016.html", "desc": "第一支自动构建真实业务的AI团队" },
+            { "id": "agent-aipy", "title": "爱派AiPy", "url": "https://ai-bot.cn/sites/63774.html", "desc": "本地Manus，国内可用、内网可用的开源智能体" },
+            { "id": "agent-coze", "title": "扣子", "url": "https://ai-bot.cn/sites/65797.html", "desc": "免费全能的AI办公智能体" },
+            { "id": "agent-01agent", "title": "01Agent", "url": "https://ai-bot.cn/sites/69212.html", "desc": "AI图文创作智能体，支持生成、排版、编辑、发布" },
+            { "id": "agent-xunfei-agent", "title": "讯飞星辰Agent", "url": "https://ai-bot.cn/sites/50068.html", "desc": "科大讯飞推出的AI智能体开发平台" },
+            { "id": "agent-manus", "title": "Manus", "url": "https://ai-bot.cn/sites/69322.html", "desc": "蝴蝶效应公司推出的自主通用AI Agent" },
+            { "id": "agent-flowith", "title": "Flowith", "url": "https://ai-bot.cn/sites/11395.html", "desc": "支持使用多家大模型的一站式AI智能体平台" },
+            { "id": "agent-openclaw", "title": "OpenClaw", "url": "https://ai-bot.cn/sites/70880.html", "desc": "开源免费的个人AI助手" },
+            { "id": "agent-genspark", "title": "Genspark", "url": "https://ai-bot.cn/sites/66341.html", "desc": "通用AI智能体，一站式AI工作空间" },
+            { "id": "agent-operator", "title": "Operator", "url": "https://ai-bot.cn/operator/", "desc": "OpenAI推出的AI智能体，能推理、联网并自主执行任务" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-chat",
+      "name": "AI聊天助手",
+      "subCategories": [
+        {
+          "name": "热门聊天助手",
+          "items": [
+            { "id": "chat-doubao", "title": "豆包", "url": "https://ai-bot.cn/sites/4189.html", "desc": "智能对话助手，办公创作全能" },
+            { "id": "chat-xunfei-spark", "title": "讯飞星火", "url": "https://ai-bot.cn/sites/1909.html", "desc": "AI智能助手，支持免费PPT生成与深度研究" },
+            { "id": "chat-tencent-yuanbao", "title": "腾讯元宝", "url": "https://ai-bot.cn/sites/12946.html", "desc": "腾讯推出的免费AI智能助手" },
+            { "id": "chat-chatgpt", "title": "ChatGPT", "url": "https://ai-bot.cn/sites/30.html", "desc": "OpenAI推出的AI聊天机器人" },
+            { "id": "chat-claude", "title": "Claude", "url": "https://ai-bot.cn/sites/460.html", "desc": "Anthropic推出的对话式AI智能助手" },
+            { "id": "chat-gemini", "title": "Gemini", "url": "https://ai-bot.cn/sites/736.html", "desc": "Google推出的多模态AI聊天与助手平台" },
+            { "id": "chat-flowith", "title": "Flowith", "url": "https://ai-bot.cn/sites/11395.html", "desc": "一站式使用GPT-5、Claude、Gemini等大模型" },
+            { "id": "chat-deepseek", "title": "DeepSeek", "url": "https://ai-bot.cn/sites/54501.html", "desc": "幻方量化推出的AI智能助手与开源大模型" },
+            { "id": "chat-kimi", "title": "Kimi智能助手", "url": "https://ai-bot.cn/sites/53747.html", "desc": "月之暗面推出的AI智能助手" },
+            { "id": "chat-qwen", "title": "千问", "url": "https://ai-bot.cn/sites/1338.html", "desc": "基于Qwen模型的全能AI助手" }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
